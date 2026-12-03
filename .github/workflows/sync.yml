@@ -21,8 +21,8 @@ jobs:
 
     env:
       UPSTREAM_URL: "https://github.com/xiaomi-msm8998-devs/android_device_qcom_sepolicy"
-      TARGET_BRANCHES: "lineage-24.0 lineage-23.2-legacy-um lineage-23.2 lineage-24.0-legacy-um"
-      UPSTREAM_BRANCHES: "lineage-24.0 lineage-23.2-legacy-um lineage-23.2 lineage-24.0-legacy-um"
+      TARGET_BRANCHES: "lineage-24.0 lineage-24.0-legacy-um"
+      UPSTREAM_BRANCHES: "lineage-24.0  lineage-24.0-legacy-um"
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
     steps:
