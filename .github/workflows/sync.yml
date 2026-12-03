@@ -1,4 +1,4 @@
-name: xiaomi-msm8998-devs_android_device_qcom_sepolicy
+name: android_device_qcom_sepolicy
 
 on:
   schedule:
@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: sync-xiaomi-msm8998-devs-android-device-qcom-sepolicy
+  group: sync-android-device-qcom-sepolicy
   cancel-in-progress: false
 
 jobs:
